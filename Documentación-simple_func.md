@@ -1,5 +1,6 @@
 # simple_func
-Función que recibe como parámetro una fecha de cumpleaños en formato string  y retorna los días que faltan para el cumpleaños en formato integer, sin considerar el día actual y tampoco el día de cumpleaños.
+Función que recibe como parámetro una fecha de cumpleaños en formato string  y retorna los días que faltan para el cumpleaños en formato integer.
+El número retornado no considerar el día actual y tampoco el día de cumpleaños.
 # Formato parametros entrada
 * %DD%MM%AAAA
 * %DD%MM%AAA
